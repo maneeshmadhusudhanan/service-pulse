@@ -1,0 +1,26 @@
+{
+  "name": "service-usage-dashboard",
+  "version": "1.0.0",
+  "description": "MERN Stack Service Usage Dashboard (MongoDB, Express, React, Node.js)",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "setup": "npm install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "seed": "node server/seed.js",
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "test": "node --test server/utils/dataCleaning.test.js",
+    "run:all": "npm run build && npm start"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

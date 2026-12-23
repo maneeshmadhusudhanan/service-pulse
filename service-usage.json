@@ -1,0 +1,1461 @@
+[
+  {
+    "service": "auth-service",
+    "date": "2026-11-23",
+    "requests": 127788,
+    "cost": 39.21
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-23",
+    "requests": 46272,
+    "cost": 84.59
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-23",
+    "requests": 99632,
+    "cost": 65.58
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-23",
+    "requests": 76517,
+    "cost": 17.9
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-23",
+    "requests": 20737,
+    "cost": 107.43
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-23",
+    "requests": 148022,
+    "cost": 53.04
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-23",
+    "requests": 16636,
+    "cost": 29.69
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-23",
+    "requests": 86014,
+    "cost": 27.17
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-11-24",
+    "requests": 119408,
+    "cost": 42.52
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-24",
+    "requests": 50376,
+    "cost": 81.92
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-24",
+    "requests": 100697,
+    "cost": 65.78
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-24",
+    "requests": 70159,
+    "cost": 18.08
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-24",
+    "requests": 22536,
+    "cost": 112.37
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-24",
+    "requests": 144900,
+    "cost": 50.01
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-24",
+    "requests": 19000,
+    "cost": 31.45
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-24",
+    "requests": 88127,
+    "cost": 27.87
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-11-25",
+    "requests": 125724,
+    "cost": 44.78
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-25",
+    "requests": 47067,
+    "cost": 88.64
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-25",
+    "requests": 101059,
+    "cost": 65.06
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-25",
+    "requests": 76166,
+    "cost": 19.21
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-25",
+    "requests": 21687,
+    "cost": 107.69
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-25",
+    "requests": 148251,
+    "cost": 51.44
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-25",
+    "requests": 16789,
+    "cost": 29.84
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-25",
+    "requests": 78637,
+    "cost": 26.16
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-11-26",
+    "requests": 127713,
+    "cost": 41.21
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-26",
+    "requests": 47002,
+    "cost": 84.42
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-26",
+    "requests": 92420,
+    "cost": 67.91
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-26",
+    "requests": 73705,
+    "cost": 19.29
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-26",
+    "requests": 19895,
+    "cost": 118.69
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-26",
+    "requests": 146652,
+    "cost": 52.11
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-26",
+    "requests": 19409,
+    "cost": 31.61
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-26",
+    "requests": 84765,
+    "cost": 27.7
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-11-27",
+    "requests": 131857,
+    "cost": 43.62
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-27",
+    "requests": 45919,
+    "cost": 82.24
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-27",
+    "requests": 93165,
+    "cost": 61.92
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-27",
+    "requests": 68670,
+    "cost": 20.18
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-27",
+    "requests": 22264,
+    "cost": 112.02
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-27",
+    "requests": 158854,
+    "cost": 52.23
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-27",
+    "requests": 19193,
+    "cost": 30.82
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-27",
+    "requests": 80839,
+    "cost": 26.04
+  },
+  {
+    "service": "  auth-service  ",
+    "date": "2026-11-28",
+    "requests": 126227,
+    "cost": 40.6
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-28",
+    "requests": 48649,
+    "cost": 92.9
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-28",
+    "requests": 94454,
+    "cost": 61.49
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-28",
+    "requests": 77731,
+    "cost": 19.03
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-28",
+    "requests": 19625,
+    "cost": 107.71
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-28",
+    "requests": 145319,
+    "cost": 53.95
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-28",
+    "requests": 18841,
+    "cost": 30.66
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-28",
+    "requests": 78133,
+    "cost": 26.55
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-11-29",
+    "requests": 134922,
+    "cost": 42.17
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-29",
+    "requests": 51617,
+    "cost": 92.44
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-29",
+    "requests": 88496,
+    "cost": 65.98
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-29",
+    "requests": 74093,
+    "cost": 19.1
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-29",
+    "requests": 20216,
+    "cost": 117.27
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-29",
+    "requests": 145366,
+    "cost": 52.52
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-29",
+    "requests": 17866,
+    "cost": 32.97
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-29",
+    "requests": 89051,
+    "cost": 26.11
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-11-30",
+    "requests": 125011,
+    "cost": 40.11
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-11-30",
+    "requests": 51168,
+    "cost": 92.56
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-11-30",
+    "requests": 92904,
+    "cost": 65.24
+  },
+  {
+    "service": "notifications",
+    "date": "2026-11-30",
+    "requests": 73255,
+    "cost": 18.08
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-11-30",
+    "requests": 21882,
+    "cost": 115.63
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-11-30",
+    "requests": 161909,
+    "cost": 53.23
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-11-30",
+    "requests": 16561,
+    "cost": 30.24
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-11-30",
+    "requests": 77541,
+    "cost": 28.62
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-01",
+    "requests": 132574,
+    "cost": 43.95
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-01",
+    "requests": 41521,
+    "cost": 12.0
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-01",
+    "requests": 46521,
+    "cost": 82.55
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-01",
+    "requests": 101806,
+    "cost": 68.0
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-01",
+    "requests": 67226,
+    "cost": 18.96
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-01",
+    "requests": 19552,
+    "cost": 119.2
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-01",
+    "requests": 161592,
+    "cost": 50.24
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-01",
+    "requests": 17928,
+    "cost": 31.22
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-01",
+    "requests": 80842,
+    "cost": 28.41
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-02",
+    "requests": 123462,
+    "cost": 40.31
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-02",
+    "requests": 48301,
+    "cost": 90.83
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-02",
+    "requests": 91409,
+    "cost": 62.31
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-02",
+    "requests": 77704,
+    "cost": 19.4
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-02",
+    "requests": 20792,
+    "cost": 115.28
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-02",
+    "requests": 145600,
+    "cost": 50.96
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-02",
+    "requests": 17533,
+    "cost": 31.38
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-02",
+    "requests": 80372,
+    "cost": 25.94
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-03",
+    "requests": 116419,
+    "cost": 42.77
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-03",
+    "requests": 45918,
+    "cost": 92.99
+  },
+  {
+    "service_name": "search-engine",
+    "timestamp": "2026-12-03T14:30:00Z",
+    "request_count": 101523,
+    "spend": 60.15
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-03",
+    "requests": 68981,
+    "cost": 19.45
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-03",
+    "requests": 20039,
+    "cost": 109.08
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-03",
+    "requests": 165800,
+    "cost": 53.53
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-03",
+    "requests": 17921,
+    "cost": 32.24
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-03",
+    "requests": 88132,
+    "cost": 25.83
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-04",
+    "requests": 116938,
+    "cost": 41.59
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-04",
+    "requests": 47413,
+    "cost": 87.59
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-04",
+    "requests": 99518,
+    "cost": 65.55
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-04",
+    "requests": 77577,
+    "cost": 17.93
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-04",
+    "requests": 20672,
+    "cost": 112.41
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-04",
+    "requests": 163969,
+    "cost": 51.14
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-04",
+    "requests": 17107,
+    "cost": 30.78
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-04",
+    "requests": 82950,
+    "cost": 26.16
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-05",
+    "requests": 119996,
+    "cost": 44.49
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-05",
+    "requests": 47563,
+    "cost": 92.45
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-05",
+    "requests": 96772,
+    "cost": 59.97
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-05",
+    "requests": 77751,
+    "cost": 19.89
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-05",
+    "requests": 22575,
+    "cost": 121.86
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-05",
+    "requests": 163647,
+    "cost": 50.52
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-05",
+    "requests": -1200,
+    "cost": 29.76
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-05",
+    "requests": 82669,
+    "cost": 25.33
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-06",
+    "requests": 122579,
+    "cost": 44.85
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-06",
+    "requests": 46196,
+    "cost": 91.5
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-06",
+    "requests": 95308,
+    "cost": 63.31
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-06",
+    "requests": 77268,
+    "cost": 20.32
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-06",
+    "requests": 21187,
+    "cost": 118.52
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-06",
+    "requests": 146438,
+    "cost": 51.49
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-06",
+    "requests": 19349,
+    "cost": 31.34
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-06",
+    "requests": 84567,
+    "cost": 27.94
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-07",
+    "requests": 116143,
+    "cost": 42.49
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-07",
+    "requests": 48021,
+    "cost": 92.35
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-07",
+    "requests": 90738,
+    "cost": 68.13
+  },
+  {
+    "name": "notifications",
+    "day": "2026-12-07 08:15:00",
+    "calls": 67162,
+    "amount": 18.16
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-07",
+    "requests": 21319,
+    "cost": 117.82
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-07",
+    "requests": 148433,
+    "cost": 50.18
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-07",
+    "requests": 19124,
+    "cost": 29.9
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-07",
+    "requests": 85270,
+    "cost": 27.45
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-08",
+    "requests": 123384,
+    "cost": 42.49
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-08",
+    "requests": 48174,
+    "cost": 93.36
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-08",
+    "requests": 91457,
+    "cost": 65.94
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-08",
+    "requests": 68989,
+    "cost": 18.72
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-08",
+    "requests": 21576,
+    "cost": 111.78
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-08",
+    "requests": 150441,
+    "cost": 54.87
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-08",
+    "requests": 16768,
+    "cost": 30.82
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-08",
+    "requests": 90699,
+    "cost": 28.88
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-09",
+    "requests": 116465,
+    "cost": 40.31
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-09",
+    "requests": 46196,
+    "cost": 93.34
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-09",
+    "requests": 101850,
+    "cost": 67.4
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-09",
+    "requests": 70496,
+    "cost": 18.09
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-09",
+    "requests": 22121,
+    "cost": 118.28
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-09",
+    "requests": 157769,
+    "cost": 56.62
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-09",
+    "requests": 18443,
+    "cost": 28.86
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-09",
+    "requests": 88261,
+    "cost": 26.24
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-10",
+    "requests": 128267,
+    "cost": 44.58
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-10",
+    "requests": 45191,
+    "cost": 83.26
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-10",
+    "requests": 89964,
+    "cost": 64.48
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-10",
+    "requests": 69377,
+    "cost": 19.28
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-10",
+    "requests": 21731,
+    "cost": 110.23
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-10",
+    "requests": 158329,
+    "cost": 51.25
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-10",
+    "requests": 17966,
+    "cost": 32.76
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-10",
+    "requests": 88651,
+    "cost": "N/A"
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-11",
+    "requests": 123471,
+    "cost": 40.69
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-11",
+    "requests": 44187,
+    "cost": 91.34
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-11",
+    "requests": 98106,
+    "cost": 61.87
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-11",
+    "requests": 74778,
+    "cost": 19.14
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-11",
+    "requests": 20757,
+    "cost": 107.11
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-11",
+    "requests": 144466,
+    "cost": 55.84
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-11",
+    "requests": 19163,
+    "cost": 31.2
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-11",
+    "requests": 88496,
+    "cost": 27.31
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-12",
+    "requests": 117961,
+    "cost": 39.81
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-12",
+    "requests": 46527,
+    "cost": 92.92
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-12",
+    "requests": 100548,
+    "cost": 67.23
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-12",
+    "requests": 76595,
+    "cost": 18.23
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-12",
+    "requests": 20158,
+    "cost": 108.6
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-12",
+    "requests": 161946,
+    "cost": 55.85
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-12",
+    "requests": 17730,
+    "cost": 31.52
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-12",
+    "requests": 79357,
+    "cost": 28.62
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-13",
+    "requests": 132292,
+    "cost": 44.8
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-13",
+    "requests": 50386,
+    "cost": 92.7
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-13",
+    "requests": 88700,
+    "cost": 66.12
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-13",
+    "requests": 70066,
+    "cost": 20.15
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-13",
+    "requests": 22015,
+    "cost": 120.86
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-13",
+    "requests": 162706,
+    "cost": -9.5
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-13",
+    "requests": 18827,
+    "cost": 29.3
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-13",
+    "requests": 89001,
+    "cost": 28.36
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-14",
+    "requests": 119448,
+    "cost": 43.86
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-14",
+    "requests": 47695,
+    "cost": 85.6
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-14",
+    "requests": 100536,
+    "cost": 61.56
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-14",
+    "requests": 66512,
+    "cost": 18.18
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-14",
+    "requests": 20422,
+    "cost": 120.87
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-14",
+    "requests": 166578,
+    "cost": 51.36
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-14",
+    "requests": 18407,
+    "cost": 30.56
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-14",
+    "requests": 90466,
+    "cost": 27.14
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-15",
+    "requests": 133784,
+    "cost": 39.74
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-15",
+    "requests": 51612,
+    "cost": 84.04
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-15",
+    "requests": 103104,
+    "cost": 61.9
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-15",
+    "requests": 67488,
+    "cost": 18.83
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-15",
+    "requests": 21767,
+    "cost": 112.0
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-15",
+    "requests": 157633,
+    "cost": 53.08
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-15",
+    "requests": 17669,
+    "cost": 31.33
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-15",
+    "requests": 80703,
+    "cost": 27.79
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-16",
+    "requests": 115033,
+    "cost": 44.5
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-16",
+    "requests": 48295,
+    "cost": 134.24
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-16",
+    "requests": 99716,
+    "cost": 65.53
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-16",
+    "requests": 70435,
+    "cost": 17.86
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-16",
+    "requests": 21551,
+    "cost": 151.56
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-16",
+    "requests": 150385,
+    "cost": 55.58
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-16",
+    "requests": 18632,
+    "cost": 30.13
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-16",
+    "requests": 81436,
+    "cost": 26.65
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-17",
+    "requests": 123048,
+    "cost": 40.8
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-17",
+    "requests": 45137,
+    "cost": 128.79
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-17",
+    "requests": 102763,
+    "cost": 65.59
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-17",
+    "requests": 76640,
+    "cost": 19.31
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-17",
+    "requests": 20331,
+    "cost": 156.29
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-17",
+    "requests": 142610,
+    "cost": 51.42
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-17",
+    "requests": 17798,
+    "cost": 31.35
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-17",
+    "requests": 86079,
+    "cost": 26.87
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-18",
+    "requests": 123843,
+    "cost": 40.32
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-18",
+    "requests": 47794,
+    "cost": 137.55
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-18",
+    "requests": 100546,
+    "cost": 61.04
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-18",
+    "requests": 67216,
+    "cost": 19.04
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-18",
+    "requests": 21446,
+    "cost": 151.67
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-18",
+    "requests": 162896,
+    "cost": 54.86
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-18",
+    "requests": 18497,
+    "cost": 29.8
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-18",
+    "requests": 79956,
+    "cost": 25.2
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-19",
+    "requests": 119896,
+    "cost": 41.85
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-19",
+    "requests": 50685,
+    "cost": 122.46
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-19",
+    "requests": 94685,
+    "cost": 65.16
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-19",
+    "requests": 68479,
+    "cost": 19.52
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-19",
+    "requests": 20981,
+    "cost": 149.69
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-19",
+    "requests": 158870,
+    "cost": 49.33
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-19",
+    "requests": 18722,
+    "cost": 32.17
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-19",
+    "requests": 78712,
+    "cost": 26.72
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-20",
+    "requests": 118517,
+    "cost": 44.69
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-20",
+    "requests": 48137,
+    "cost": 122.04
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-20",
+    "requests": 92147,
+    "cost": 67.12
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-20",
+    "requests": 71498,
+    "cost": 19.8
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-20",
+    "requests": 21563,
+    "cost": 165.86
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-20",
+    "requests": 157367,
+    "cost": 56.34
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-20",
+    "requests": 19127,
+    "cost": 31.49
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-20",
+    "requests": 86947,
+    "cost": 27.02
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-21",
+    "requests": 131611,
+    "cost": 42.28
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-21",
+    "requests": 51050,
+    "cost": 134.68
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-21",
+    "requests": 95610,
+    "cost": 61.84
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-21",
+    "requests": 69088,
+    "cost": 19.37
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-21",
+    "requests": 21893,
+    "cost": 155.71
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-21",
+    "requests": 158143,
+    "cost": 51.33
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-21",
+    "requests": 16783,
+    "cost": 30.07
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-21",
+    "requests": 80931,
+    "cost": 26.32
+  },
+  {
+    "service": "auth-service",
+    "date": "2026-12-22",
+    "requests": 125803,
+    "cost": 39.87
+  },
+  {
+    "service": "payments-api",
+    "date": "2026-12-22",
+    "requests": 45936,
+    "cost": 133.78
+  },
+  {
+    "service": "search-engine",
+    "date": "2026-12-22",
+    "requests": 99170,
+    "cost": 60.1
+  },
+  {
+    "service": "notifications",
+    "date": "2026-12-22",
+    "requests": 70935,
+    "cost": 19.11
+  },
+  {
+    "service": "media-pipeline",
+    "date": "2026-12-22",
+    "requests": 20717,
+    "cost": 148.88
+  },
+  {
+    "service": "analytics-ingest",
+    "date": "2026-12-22",
+    "requests": 153019,
+    "cost": 56.0
+  },
+  {
+    "service": "billing-worker",
+    "date": "2026-12-22",
+    "requests": 18242,
+    "cost": 31.85
+  },
+  {
+    "service": "user-profile",
+    "date": "2026-12-22",
+    "requests": 88794,
+    "cost": 28.0
+  },
+  "corrupted-entry",
+  null,
+  {
+    "service": "   ",
+    "date": "2026-12-15",
+    "requests": 100,
+    "cost": 1.25
+  },
+  {
+    "service": "auth-service",
+    "requests": 4000,
+    "cost": 5.0
+  }
+]
