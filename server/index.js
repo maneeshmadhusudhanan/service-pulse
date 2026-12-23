@@ -150,8 +150,9 @@ async function start() {
     );
   }
 
-  app.listen(PORT, "127.0.0.1", () => {
-    console.log(`Service Usage Dashboard running at http://127.0.0.1:${PORT} (${storageMode})`);
+  const HOST = process.env.HOST || "0.0.0.0";
+  app.listen(PORT, HOST, () => {
+    console.log(`Service Usage Dashboard running at http://${HOST}:${PORT} (${storageMode})`);
   });
 }
 
